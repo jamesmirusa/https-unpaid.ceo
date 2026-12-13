@@ -21,6 +21,8 @@ namespace UnpaidCeo.Core.Content
         public string Missions { get; set; }
         /// <summary>Further storylet files (chapters 2–3 and later), appended after <see cref="Storylets"/>.</summary>
         public string[] MoreStorylets { get; set; }
+        /// <summary>Business simulator: the business library, billionaire paths and encyclopedia (library.json).</summary>
+        public string Library { get; set; }
     }
 
     /// <summary>A named character; Name maps a language code to the display name.</summary>
@@ -59,6 +61,8 @@ namespace UnpaidCeo.Core.Content
         /// <summary>Lessons in file order: the order they unlock in when several trigger in one month.</summary>
         public IReadOnlyList<LessonDef> LessonsInOrder => LessonList;
         public IReadOnlyDictionary<string, MissionDef> Missions { get; private set; }
+        /// <summary>Business simulator: read-only reference content (never null; empty when library.json is absent).</summary>
+        public UnpaidCeo.Core.Library.LibraryCatalog Library { get; private set; }
 
         internal List<IndustryDef> IndustryList { get; private set; }
         internal List<FreeActionDef> FreeActionList { get; private set; }
@@ -104,6 +108,7 @@ namespace UnpaidCeo.Core.Content
                 MissionList = missions,
                 Missions = ToDict(missions, m => m.Id),
                 Balance = Parse<Balance>(files.Balance) ?? new Balance(),
+                Library = Parse<UnpaidCeo.Core.Library.LibraryCatalog>(files.Library) ?? new UnpaidCeo.Core.Library.LibraryCatalog(),
             };
         }
 

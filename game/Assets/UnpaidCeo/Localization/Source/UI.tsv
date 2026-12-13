@@ -578,3 +578,342 @@ need.relationships.low	Your close ones feel forgotten	Близкие чувст�
 need.knowledge.low	Knowledge is low — a lesson would help	Знаний мало — поможет урок
 need.reputation.low	Your reputation is slipping	Репутация падает
 toast.money_week	A money date this week — check the calendar	На этой неделе платёж — загляните в календарь
+lib.tier.0.name	Side hustle	Подработка
+lib.tier.0.body	Start with what you have: time, a phone and skills. Goal: first income and first lessons.	Начни с того, что есть: время, телефон и навыки. Цель — первый доход и первые уроки.
+lib.tier.1.name	Micro business	Микробизнес
+lib.tier.1.body	Your first real business: small money in, every mistake is cheap.	Первый настоящий бизнес: вложения маленькие, каждая ошибка стоит недорого.
+lib.tier.2.name	Small business	Малый бизнес
+lib.tier.2.body	Staff, equipment, loans: now systems matter more than your own hands.	Персонал, оборудование, кредиты: теперь системы важнее твоих рук.
+lib.tier.3.name	Company	Компания
+lib.tier.3.body	Repeatable model, managers, monthly revenue. You start being a CEO, not a worker.	Повторяемая модель, управляющие, регулярная выручка. Ты становишься CEO, а не работником.
+lib.tier.4.name	Corporation	Корпорация
+lib.tier.4.body	Valuation, investors, franchises, acquisitions: you grow on other people's capital.	Оценка, инвесторы, франшизы, поглощения: рост на чужом капитале.
+lib.tier.5.name	Empire	Империя
+lib.tier.5.body	Holdings, platforms, IPO, deep tech: bets measured in hundreds of millions.	Холдинги, платформы, IPO, глубокие технологии: ставки в сотни миллионов.
+lib.tier.6.name	Billionaires' club	Клуб миллиардеров
+lib.tier.6.body	You made it. Now protect it, pass it on and back the next founders.	Ты дошёл. Теперь сохрани, передай и поддержи следующих основателей.
+lib.biz.ai_freelance.name	AI freelancer	AI-фрилансер
+lib.biz.ai_freelance.pitch	Do writing, design or data jobs with AI tools for small clients: companies pay for speed, not for hours.	Тексты, дизайн или таблицы с помощью ИИ для малого бизнеса: платят за скорость, а не за часы.
+lib.biz.ai_freelance.first	Pick one job (e.g. product photos for local shops) and sell it to 10 businesses on your street.	Выбери одну задачу (например, фото товаров для магазинов) и предложи её 10 бизнесам на своей улице.
+lib.biz.ai_freelance.risk	Prices fall as everyone gets the same tools: niche down or sell results, not tasks.	Цены падают, у всех те же инструменты: сужай нишу и продавай результат, а не задачи.
+lib.biz.delivery_gig.name	Delivery gigs	Доставка
+lib.biz.delivery_gig.pitch	Food and parcel delivery through apps: money from day one, no boss, no start-up cost.	Еда и посылки через приложения: деньги с первого дня, без начальника и вложений.
+lib.biz.delivery_gig.first	Track every expense (fuel, phone, repairs): your real hourly rate is lower than the app shows.	Записывай каждый расход (бензин, телефон, ремонт): реальный заработок в час ниже, чем показывает приложение.
+lib.biz.delivery_gig.risk	Robots and self-driving delivery squeeze this by 2030; it is a launch pad, not a career.	К 2030 роботы и беспилотники сожмут этот рынок: это трамплин, а не карьера.
+lib.biz.resale_flip.name	Resale flipping	Перепродажа
+lib.biz.resale_flip.pitch	Buy cheap at thrift stores and sales, sell online: the second-hand market keeps growing.	Покупаешь дёшево на распродажах и в секонд-хендах, продаёшь онлайн: рынок б/у растёт.
+lib.biz.resale_flip.first	Flip 20 items in one category, write down buy price, sell price and days to sell.	Перепродай 20 вещей одной категории, записывай цену покупки, продажи и дни до продажи.
+lib.biz.resale_flip.risk	Fakes: one counterfeit item can get your account banned and bring a lawsuit.	Подделки: одна фальшивая вещь — бан аккаунта и иск.
+lib.biz.ugc_creator.name	UGC creator	UGC-креатор
+lib.biz.ugc_creator.pitch	Brands pay for short honest videos with their product to run as ads: no big following needed.	Бренды платят за короткие честные видео со своим товаром для рекламы: большая аудитория не нужна.
+lib.biz.ugc_creator.first	Film 5 sample videos for products you already own and send them to 30 small brands.	Сними 5 пробных роликов с вещами, которые у тебя уже есть, и отправь 30 небольшим брендам.
+lib.biz.ugc_creator.risk	Paid reviews without a clear 'ad' label break advertising rules.	Платный отзыв без пометки «реклама» нарушает законы о рекламе.
+lib.biz.online_tutor.name	Online tutor	Онлайн-репетитор
+lib.biz.online_tutor.pitch	Teach what you know over video: exams, languages, coding. AI makes a good tutor faster, not useless.	Учишь тому, что знаешь, по видео: экзамены, языки, код. ИИ делает хорошего репетитора быстрее, а не ненужным.
+lib.biz.online_tutor.first	Find 3 students through parents' groups and ask what result they are paying for.	Найди 3 учеников через родительские чаты и спроси, за какой результат они платят.
+lib.biz.online_tutor.risk	Your time is the ceiling: grow by group lessons or by turning your method into a product.	Потолок — твоё время: расти через группы или преврати свою методику в продукт.
+lib.biz.senior_helper.name	Help for seniors	Помощь пожилым
+lib.biz.senior_helper.pitch	Tech help, errands and company for older people: the population is aging fast and families are busy.	Настроить телефон, сходить в аптеку, побыть рядом: население стареет, а у детей нет времени.
+lib.biz.senior_helper.first	Offer a 'phone and tablet set-up' visit to 5 families you know and ask what else they need.	Предложи 5 знакомым семьям визит «настрою телефон и планшет» и спроси, что ещё нужно.
+lib.biz.senior_helper.risk	Trust is everything: background checks and clear prices from day one.	Всё держится на доверии: проверка биографии и понятные цены с первого дня.
+lib.biz.coffee_cart.name	Coffee cart	Кофейная тележка
+lib.biz.coffee_cart.pitch	A cart at a busy spot: low rent, fast cash, and a lesson in unit economics every morning.	Тележка в людном месте: низкая аренда, быстрые деньги и урок юнит-экономики каждое утро.
+lib.biz.coffee_cart.first	Count passers-by at three spots for an hour each before you pick one.	Посчитай прохожих в трёх местах по часу, прежде чем выбрать одно.
+lib.biz.coffee_cart.risk	Weather, permits and a bad spot can sink it; cost per cup decides everything.	Погода, разрешения и плохое место могут утопить; всё решает себестоимость чашки.
+lib.biz.cleaning_service.name	Cleaning service	Клининг
+lib.biz.cleaning_service.pitch	Homes and offices: steady repeat demand, cheap to start, easy to add crews.	Квартиры и офисы: постоянный повторный спрос, дешёвый старт, легко добавлять бригады.
+lib.biz.cleaning_service.first	Do the first 10 jobs yourself and time every task: that becomes your price list.	Сделай первые 10 заказов сам и засеки время каждой задачи: так появится прайс.
+lib.biz.cleaning_service.risk	Paying crews off the books or as fake contractors leads to back taxes and fines.	Зарплата «в конверте» или фиктивные подрядчики — доначисление налогов и штрафы.
+lib.biz.mobile_detailing.name	Mobile car detailing	Выездной детейлинг
+lib.biz.mobile_detailing.pitch	You come to the car, at home or at work: people pay to save the trip.	Чистишь машину у дома или офиса клиента: люди платят за то, что не надо ехать.
+lib.biz.mobile_detailing.first	Post before/after photos in 3 local groups and sign up 2 office parking lots.	Выложи фото «до/после» в 3 местных группах и договорись с 2 офисными парковками.
+lib.biz.mobile_detailing.risk	Weather and water rules; growth needs systems, not just your own hands.	Погода и правила по воде; для роста нужны системы, а не только твои руки.
+lib.biz.ai_automation_agency.name	AI automation agency	Агентство ИИ-автоматизации
+lib.biz.ai_automation_agency.pitch	Set up AI assistants, chatbots and automations for local businesses: they want the gains but lack the time.	Настраиваешь ИИ-помощников, чат-ботов и автоматизации для местного бизнеса: выгоду хотят все, времени нет ни у кого.
+lib.biz.ai_automation_agency.first	Pick one industry (dentists, realtors) and automate one painful task for a first client at a discount.	Выбери одну отрасль (стоматологии, риелторы) и автоматизируй одну больную задачу первому клиенту со скидкой.
+lib.biz.ai_automation_agency.risk	Clients churn when tools change; win with monthly support and measured savings.	Клиенты уходят, когда меняются инструменты: держи их ежемесячной поддержкой и посчитанной экономией.
+lib.biz.content_studio.name	Short-video studio	Студия коротких видео
+lib.biz.content_studio.pitch	Shoot and edit short videos for local brands every month: everyone needs content, few can make it.	Снимаешь и монтируешь короткие ролики для местных брендов каждый месяц: контент нужен всем, делать умеют немногие.
+lib.biz.content_studio.first	Make one free month for a café you like and publish the numbers it got.	Сделай бесплатный месяц для любимого кафе и опубликуй, какие цифры он дал.
+lib.biz.content_studio.risk	Platforms change rules overnight; never depend on one app.	Платформы меняют правила за ночь; не завись от одного приложения.
+lib.biz.ev_charger_install.name	EV charger installer	Установка зарядок для электромобилей
+lib.biz.ev_charger_install.pitch	Install home and workplace chargers: electric cars keep spreading and every one needs a plug.	Ставишь зарядки дома и на работе: электромобилей всё больше, и каждому нужна розетка.
+lib.biz.ev_charger_install.first	Get licensed (or partner with a licensed electrician) and team up with 2 car dealers.	Получи лицензию (или работай с лицензированным электриком) и договорись с 2 автосалонами.
+lib.biz.ev_charger_install.risk	Needs a license and insurance; incentives and car sales can swing with politics.	Нужны лицензия и страховка; льготы и продажи машин зависят от политики.
+lib.biz.food_truck.name	Food truck	Фудтрак
+lib.biz.food_truck.pitch	A kitchen on wheels: test a menu and locations before you ever sign a lease.	Кухня на колёсах: проверяешь меню и места до того, как подпишешь аренду.
+lib.biz.food_truck.first	Run 4 weekends at markets and events before buying: rent a truck first.	Отработай 4 выходных на ярмарках и событиях до покупки: сначала арендуй грузовик.
+lib.biz.food_truck.risk	Thin margins, repairs and seasons: know your break-even day by day.	Тонкая маржа, ремонт и сезонность: знай точку безубыточности по дням.
+lib.biz.resale_store.name	Resale store	Ресейл-магазин
+lib.biz.resale_store.pitch	A curated second-hand shop, online and offline: people want brands for less and less waste.	Магазин отобранных б/у вещей, онлайн и офлайн: люди хотят бренды дешевле и меньше отходов.
+lib.biz.resale_store.first	Pick one niche (sneakers, kids' clothes, vintage) and stock it from 3 sources.	Выбери одну нишу (кроссовки, детская одежда, винтаж) и найди 3 источника товара.
+lib.biz.resale_store.risk	Stock that does not sell eats your cash; authenticate every branded item.	Непроданный товар съедает деньги; проверяй подлинность каждой брендовой вещи.
+lib.biz.box_truck_logistics.name	Box truck logistics	Грузоперевозки на фургоне
+lib.biz.box_truck_logistics.pitch	Last-mile and business deliveries with your own truck: online shopping keeps every truck busy.	Доставка последней мили и для бизнеса на своём грузовике: онлайн-покупки загружают каждую машину.
+lib.biz.box_truck_logistics.first	Line up 2 steady business clients before you buy the truck.	Найди 2 постоянных бизнес-клиента до покупки грузовика.
+lib.biz.box_truck_logistics.risk	Clients pay in 30–60 days while fuel is paid today: plan for the cash gap.	Клиенты платят через 30–60 дней, а бензин — сегодня: готовься к кассовому разрыву.
+lib.biz.home_care_agency.name	Home care agency	Агентство ухода на дому
+lib.biz.home_care_agency.pitch	Caregivers who help seniors at home: one of the fastest-growing kinds of jobs as the population ages.	Сиделки и помощники для пожилых дома: одна из самых быстрорастущих сфер, население стареет.
+lib.biz.home_care_agency.first	Learn your state's licensing rules and sign one hospital or clinic as a referral partner.	Узнай правила лицензирования в своём штате и договорись с одной больницей или клиникой о направлениях.
+lib.biz.home_care_agency.risk	Licensing, staff turnover and how workers are classified decide whether you survive.	Лицензии, текучка персонала и правильное оформление работников решают, выживешь ли ты.
+lib.biz.solar_heatpump.name	Solar and heat pump installer	Монтаж солнечных панелей и тепловых насосов
+lib.biz.solar_heatpump.pitch	Put panels and heat pumps on homes: power bills rise and electrification keeps going.	Ставишь панели и тепловые насосы на дома: счета за свет растут, электрификация продолжается.
+lib.biz.solar_heatpump.first	Start as a subcontractor for an established installer to learn costs and permits.	Начни субподрядчиком у опытного монтажника, чтобы понять затраты и разрешения.
+lib.biz.solar_heatpump.risk	Subsidies change with politics: a business that only works with subsidies is fragile.	Субсидии меняются вместе с политикой: бизнес, живой только на субсидиях, хрупкий.
+lib.biz.recovery_studio.name	Recovery studio	Студия восстановления
+lib.biz.recovery_studio.pitch	Sauna, cold plunge and stretching by membership: wellness spending keeps growing.	Сауна, ледяная купель и растяжка по абонементу: траты на здоровье растут.
+lib.biz.recovery_studio.first	Pre-sell 50 memberships before you sign the lease.	Продай 50 абонементов заранее, до подписания аренды.
+lib.biz.recovery_studio.risk	Fads fade and leases do not: memberships must cover rent before you open.	Мода проходит, а аренда остаётся: абонементы должны покрывать аренду ещё до открытия.
+lib.biz.micro_saas.name	Micro-SaaS	Микро-SaaS
+lib.biz.micro_saas.pitch	Small software for one narrow group that pays monthly: recurring revenue is what buyers value most.	Небольшая программа для одной узкой группы с ежемесячной оплатой: регулярную выручку покупатели ценят выше всего.
+lib.biz.micro_saas.first	Interview 20 people from one niche about their most annoying task before writing code.	Опроси 20 человек из одной ниши об их самой надоевшей задаче до того, как писать код.
+lib.biz.micro_saas.risk	Most software products never find paying users: test demand first, build second.	Большинство программ не находят платящих: сначала проверь спрос, потом строй.
+lib.biz.coffee_franchise.name	Café chain	Сеть кофеен
+lib.biz.coffee_franchise.pitch	Turn one working café into a chain with a recipe book anyone can follow.	Превращаешь одну работающую кофейню в сеть с регламентом, по которому справится любой.
+lib.biz.coffee_franchise.first	Write down every process of your best location until a new manager can run it alone.	Опиши каждый процесс лучшей точки, пока новый управляющий не сможет вести её сам.
+lib.biz.coffee_franchise.risk	Opening too fast before the model works everywhere is how chains die.	Сети умирают, когда открываются быстрее, чем модель начинает работать везде.
+lib.biz.fulfillment_warehouse.name	Fulfillment warehouse	Склад фулфилмента
+lib.biz.fulfillment_warehouse.pitch	Store, pack and ship for online brands: they grow, you grow with them.	Хранишь, упаковываешь и отправляешь товары онлайн-брендов: растут они — растёшь ты.
+lib.biz.fulfillment_warehouse.first	Sign 5 small online brands before leasing space; start in a shared warehouse.	Подпиши 5 небольших онлайн-брендов до аренды; начни в общем складе.
+lib.biz.fulfillment_warehouse.risk	Big fixed costs: an empty warehouse burns cash fast.	Большие постоянные расходы: пустой склад быстро сжигает деньги.
+lib.biz.cyber_msp.name	IT and cybersecurity for small business	ИТ и кибербезопасность для малого бизнеса
+lib.biz.cyber_msp.pitch	Monthly IT and security for offices without an IT team: attacks on small firms keep rising.	Ежемесячное обслуживание ИТ и защиты для офисов без своего айтишника: атак на малый бизнес всё больше.
+lib.biz.cyber_msp.first	Offer a free security check to 10 local offices and fix what you find for a monthly fee.	Предложи бесплатную проверку безопасности 10 местным офисам и исправляй найденное за абонентскую плату.
+lib.biz.cyber_msp.risk	One breach on your watch can end the company: insurance and certifications first.	Один взлом под твоей защитой может закрыть компанию: сначала страховка и сертификаты.
+lib.biz.dc_electrical.name	Electrical contractor for data centers	Электромонтаж для дата-центров
+lib.biz.dc_electrical.pitch	Wire data centers, substations and factories: AI's hunger for power has made electricians scarce.	Проводка дата-центров, подстанций и заводов: ИИ съедает столько энергии, что электриков не хватает.
+lib.biz.dc_electrical.first	Hire 2 licensed masters and bid on subcontracts under a big general contractor.	Найми 2 лицензированных мастеров и бери субподряды у крупного генподрядчика.
+lib.biz.dc_electrical.risk	Big projects pay late and penalties are harsh; one bad bid can wipe a year.	Крупные проекты платят поздно, штрафы жёсткие; одна неудачная заявка может стереть год.
+lib.biz.dtc_brand.name	Direct-to-consumer brand	Свой бренд онлайн (D2C)
+lib.biz.dtc_brand.pitch	Your own product sold online straight to customers: higher margins, but you buy every customer.	Свой товар напрямую покупателю через интернет: маржа выше, но каждого клиента ты покупаешь.
+lib.biz.dtc_brand.first	Sell 100 units through pre-orders before you order inventory.	Продай 100 штук по предзаказу до того, как закажешь партию.
+lib.biz.dtc_brand.risk	If a customer costs more to win than they bring, growth burns the company.	Если клиент стоит дороже, чем приносит, рост сжигает компанию.
+lib.biz.vertical_ai_saas.name	Vertical AI software	Отраслевой ИИ-софт
+lib.biz.vertical_ai_saas.pitch	AI agents built for one industry (clinics, law, logistics) that do real work: the hottest software market of the decade.	ИИ-агенты для одной отрасли (клиники, юристы, логистика), которые делают реальную работу: самый горячий рынок софта десятилетия.
+lib.biz.vertical_ai_saas.first	Own one industry's workflow end to end and charge for results, then raise a round to scale sales.	Закрой весь рабочий процесс одной отрасли и бери плату за результат, потом привлеки раунд на продажи.
+lib.biz.vertical_ai_saas.risk	Big tech can copy features: your moat is industry data, integrations and trust.	Гиганты могут скопировать функции: твоя защита — отраслевые данные, интеграции и доверие.
+lib.biz.hvac_rollup.name	Home services roll-up	Скупка местных сервисов (roll-up)
+lib.biz.hvac_rollup.pitch	Buy local HVAC, plumbing and electrical firms whose owners retire: small firms sell cheap, a big group is worth more.	Покупаешь местные фирмы по отоплению, сантехнике и электрике у уходящих на пенсию владельцев: малые продаются дёшево, крупная группа стоит дороже.
+lib.biz.hvac_rollup.first	Buy one profitable firm with an SBA-style loan and keep its best people.	Купи одну прибыльную фирму в кредит и сохрани её лучших людей.
+lib.biz.hvac_rollup.risk	Debt and integration: buy too fast and one bad deal sinks the group.	Долги и интеграция: купишь слишком быстро — одна плохая сделка утопит всю группу.
+lib.biz.franchise_network.name	Franchise network	Франчайзинговая сеть
+lib.biz.franchise_network.pitch	Others open your concept with their money and pay you royalties from revenue.	Другие открывают твой формат на свои деньги и платят тебе роялти с выручки.
+lib.biz.franchise_network.first	Prove the model in 3–5 own locations, then write an honest franchise disclosure.	Докажи модель на 3–5 своих точках, потом подготовь честное раскрытие франшизы.
+lib.biz.franchise_network.risk	Bad franchisees hurt the whole brand; royalties come from revenue, not profit, so partners must earn.	Плохие франчайзи бьют по всему бренду; роялти берутся с выручки, поэтому партнёры должны зарабатывать.
+lib.biz.commercial_property.name	Commercial property	Коммерческая недвижимость
+lib.biz.commercial_property.pitch	Own warehouses and shops and collect rent: slow, steady and leveraged.	Владеешь складами и помещениями и получаешь аренду: медленно, стабильно, с плечом.
+lib.biz.commercial_property.first	Buy the building your own business rents, with 25–35% down.	Купи здание, которое арендует твой же бизнес, с первым взносом 25–35%.
+lib.biz.commercial_property.risk	Interest rates and empty units: too much debt turns a calm asset into a trap.	Ставки и пустые помещения: слишком много долга превращают спокойный актив в ловушку.
+lib.biz.battery_storage.name	Battery energy storage	Накопители энергии
+lib.biz.battery_storage.pitch	Big batteries that buy cheap power and sell it at peak: grids need them for solar, wind and data centers.	Большие батареи покупают дешёвую энергию и продают в пик: сетям они нужны для солнца, ветра и дата-центров.
+lib.biz.battery_storage.first	Partner on one small project with a utility contract before building your own.	Войди партнёром в один небольшой проект с контрактом энергокомпании, прежде чем строить свой.
+lib.biz.battery_storage.risk	Huge upfront capital and grid rules; returns depend on long contracts.	Огромные вложения вперёд и правила сетей; доход зависит от долгих контрактов.
+lib.biz.clinic_network.name	Clinic network	Сеть клиник
+lib.biz.clinic_network.pitch	Outpatient and telehealth clinics for a specific need: care is moving out of hospitals.	Амбулаторные и онлайн-клиники для конкретной задачи: медицина уходит из больниц.
+lib.biz.clinic_network.first	Open one clinic for one clear need (physical therapy, senior care) and measure patient results.	Открой одну клинику под одну понятную задачу (реабилитация, уход за пожилыми) и измеряй результаты пациентов.
+lib.biz.clinic_network.risk	Heavy regulation and insurance payments; doctors and trust are the real assets.	Жёсткое регулирование и выплаты страховых; настоящие активы — врачи и доверие.
+lib.biz.ipo_company.name	Public company (IPO)	Публичная компания (IPO)
+lib.biz.ipo_company.pitch	Sell new shares on the stock market: the public pays the highest price per dollar of profit.	Продаёшь новые акции на бирже: публичный рынок платит больше всех за доллар прибыли.
+lib.biz.ipo_company.first	Hit steady, predictable profit and hire bankers; plan for a lock-up after listing.	Выйди на стабильную предсказуемую прибыль и найми банкиров; после листинга будет запрет на продажу акций.
+lib.biz.ipo_company.risk	Every quarter is judged in public; banks and costs take 8–12% of what you raise.	Каждый квартал оценивают публично; банки и расходы забирают 8–12% привлечённого.
+lib.biz.holding_company.name	Holding company	Холдинг
+lib.biz.holding_company.pitch	Own many profitable businesses and reinvest their cash into more: compounding at company scale.	Владеешь многими прибыльными бизнесами и вкладываешь их деньги в новые: сложный процент в масштабе компаний.
+lib.biz.holding_company.first	Set one rule for what you buy and at what price, and never break it in a hot market.	Задай одно правило, что и по какой цене покупаешь, и не нарушай его на горячем рынке.
+lib.biz.holding_company.risk	Overpaying in a hot market is the classic holding mistake.	Переплатить на горячем рынке — классическая ошибка холдинга.
+lib.biz.marketplace_platform.name	Marketplace platform	Маркетплейс
+lib.biz.marketplace_platform.pitch	Connect buyers and sellers and take a cut: each new user makes it more useful for the rest.	Соединяешь покупателей и продавцов и берёшь комиссию: каждый новый участник делает площадку полезнее для остальных.
+lib.biz.marketplace_platform.first	Win one city or one category so completely that both sides come to you.	Займи один город или одну категорию так плотно, что обе стороны придут к тебе сами.
+lib.biz.marketplace_platform.risk	Chicken-and-egg start and fraud on the platform; burning cash on growth can kill it.	Проблема «курицы и яйца» на старте и мошенники на площадке; сжигание денег ради роста может убить.
+lib.biz.ai_infrastructure.name	AI infrastructure	ИИ-инфраструктура
+lib.biz.ai_infrastructure.pitch	Data centers, chips and power for AI: the biggest capital wave of the decade.	Дата-центры, чипы и энергия для ИИ: самая большая волна вложений десятилетия.
+lib.biz.ai_infrastructure.first	Secure power and land first: in this market electricity is the bottleneck.	Сначала обеспечь энергию и землю: на этом рынке узкое место — электричество.
+lib.biz.ai_infrastructure.risk	Billions in debt and a market that can overbuild: timing is everything.	Миллиарды долга и риск построить больше, чем нужно: всё решает момент.
+lib.biz.longevity_biotech.name	Health and longevity biotech	Биотех здоровья и долголетия
+lib.biz.longevity_biotech.pitch	Drugs and therapies for aging and chronic disease: huge demand from an aging, richer world.	Лекарства и терапии от старения и хронических болезней: огромный спрос стареющего и богатеющего мира.
+lib.biz.longevity_biotech.first	Fund one clear test with a measurable result before building a big lab.	Профинансируй одну понятную проверку с измеримым результатом, прежде чем строить большую лабораторию.
+lib.biz.longevity_biotech.risk	Most drugs fail trials; years of losses before any revenue.	Большинство лекарств проваливают испытания; годы убытков до первой выручки.
+lib.biz.defense_drones.name	Drones and autonomy	Дроны и автономные системы
+lib.biz.defense_drones.pitch	Drones and autonomous systems for inspection, delivery, farming and defense.	Дроны и автономные системы для инспекции, доставки, сельского хозяйства и обороны.
+lib.biz.defense_drones.first	Win one paying civil customer (power-line inspection, farms) before chasing big contracts.	Получи одного платящего гражданского клиента (осмотр ЛЭП, фермы) до погони за крупными контрактами.
+lib.biz.defense_drones.risk	Export rules, government budgets and ethics; long sales cycles.	Экспортные правила, госбюджеты и этика; долгие продажи.
+lib.biz.venture_fund.name	Venture fund	Венчурный фонд
+lib.biz.venture_fund.pitch	Back young companies with your money and experience: a few big wins pay for all the misses.	Вкладываешь деньги и опыт в молодые компании: несколько больших побед окупают все промахи.
+lib.biz.venture_fund.first	Invest small amounts in 20 founders you understand before raising money from others.	Вложи небольшие суммы в 20 основателей, которых понимаешь, до того как привлекать чужие деньги.
+lib.biz.venture_fund.risk	Most startups fail; you lose other people's money if you chase hype.	Большинство стартапов закрываются; гонясь за модой, ты теряешь чужие деньги.
+lib.biz.family_office.name	Family office and giving	Семейный офис и благотворительность
+lib.biz.family_office.pitch	Protect the fortune, pass it on wisely and give back: the last stage of the game.	Сохранить состояние, разумно передать и вернуть обществу: последняя ступень игры.
+lib.biz.family_office.first	Write down what the money is for: family, causes, the next founders.	Запиши, для чего эти деньги: семья, дело жизни, будущие основатели.
+lib.biz.family_office.risk	The biggest risk now is losing it: fraud, family fights and overconfidence.	Главный риск теперь — всё потерять: мошенники, семейные ссоры и самоуверенность.
+lib.path.tech_founder.name	Tech founder	Технологический основатель
+lib.path.tech_founder.body	Sell a skill, turn it into a service, turn the service into software that pays monthly, raise money, go public. Most of today's new billionaires own stakes in software and AI companies.	Продаёшь навык, превращаешь его в услугу, услугу — в программу с ежемесячной оплатой, привлекаешь деньги, выходишь на биржу. Большинство новых миллиардеров владеют долями в софтверных и ИИ-компаниях.
+lib.path.tech_founder.example	Tobi Lütke opened an online snowboard shop; the shop software he wrote became Shopify.	Тоби Лютке открыл интернет-магазин сноубордов; программа для магазина, которую он написал, стала Shopify.
+lib.path.roll_up.name	Buy-and-build	Покупай и строй
+lib.path.roll_up.body	Learn a boring service business, then buy similar small firms cheaply and run them together: the same profit is worth more inside a bigger company.	Изучаешь «скучный» сервисный бизнес, потом дёшево покупаешь похожие маленькие фирмы и управляешь ими вместе: та же прибыль внутри большой компании стоит дороже.
+lib.path.roll_up.example	Mark Leonard built Constellation Software by buying hundreds of small software firms and keeping them running.	Марк Леонард построил Constellation Software, купив сотни маленьких софтверных фирм и сохранив их работу.
+lib.path.franchise_king.name	Franchise builder	Король франшиз
+lib.path.franchise_king.body	Perfect one small food business, write it down as a system, then let others open it with their money.	Доводишь до идеала один маленький бизнес еды, описываешь его как систему, потом даёшь другим открывать его на свои деньги.
+lib.path.franchise_king.example	Fred DeLuca opened a sandwich shop in 1965 with a $1,000 loan from family friend Peter Buck; it became Subway.	Фред Делука открыл сэндвичную в 1965 году на $1000, одолженные другом семьи Питером Баком; так появился Subway.
+lib.path.real_estate.name	Property builder	Путь недвижимости
+lib.path.real_estate.body	Start with trucks, move into warehouses, then own the buildings: rent and leverage compound for decades.	Начинаешь с грузовиков, переходишь к складам, потом владеешь зданиями: аренда и плечо растут десятилетиями.
+lib.path.real_estate.example	Donald Bren started as a homebuilder in the 1950s and later bought out the Irvine Company, one of America's largest landowners.	Дональд Брен начинал строителем домов в 1950-х, а позже выкупил Irvine Company — одного из крупнейших землевладельцев США.
+lib.path.brand_builder.name	Brand builder	Создатель бренда
+lib.path.brand_builder.body	Learn what makes people buy by making content, then sell your own product straight to them.	Учишься понимать, почему люди покупают, делая контент, а потом продаёшь им свой товар напрямую.
+lib.path.brand_builder.example	Sara Blakely started Spanx in 2000 with $5,000 of savings and owned all of it for years.	Сара Блейкли основала Spanx в 2000 году на $5000 сбережений и много лет владела компанией целиком.
+lib.path.energy.name	Energy transition	Энергетический переход
+lib.path.energy.body	Ride electrification from installing chargers to owning storage and power for data centers.	Идёшь за электрификацией: от установки зарядок до накопителей и энергии для дата-центров.
+lib.path.energy.example	Robin Zeng founded CATL in 2011; it became the world's largest maker of electric-car batteries.	Робин Цзэн основал CATL в 2011 году; компания стала крупнейшим в мире производителем батарей для электромобилей.
+lib.path.care_economy.name	Care economy	Экономика заботы
+lib.path.care_economy.body	Serve the aging population: from helping one family to running clinics.	Служишь стареющему населению: от помощи одной семье до сети клиник.
+lib.path.care_economy.example	Thomas Frist Jr. co-founded Hospital Corporation of America (HCA) in 1968 with his father and Jack Massey.	Томас Фрист-младший в 1968 году вместе с отцом и Джеком Мэсси основал Hospital Corporation of America (HCA).
+lib.path.marketplace.name	Marketplace founder	Основатель маркетплейса
+lib.path.marketplace.body	Learn buying and selling yourself, then build the place where everyone else buys and sells.	Сам учишься покупать и продавать, а потом строишь площадку, где покупают и продают все остальные.
+lib.path.marketplace.example	Pierre Omidyar wrote eBay as a weekend side project in 1995.	Пьер Омидьяр написал eBay как проект выходного дня в 1995 году.
+enc.jtbd.title	Jobs to Be Done	Работа, которую нанимают (JTBD)
+enc.jtbd.body	Customers 'hire' a product to make progress in a situation. Write it as: when [situation], I want [progress], so that [result]. People switch only when the push of the old way and the pull of the new beat their anxiety and habit.	Клиент «нанимает» продукт, чтобы продвинуться в своей ситуации. Формула: когда [ситуация], я хочу [прогресс], чтобы [результат]. Человек переходит, только если толчок от старого и притяжение нового сильнее тревоги и привычки.
+enc.disruption.title	Disruptive innovation	Подрывная инновация
+enc.disruption.body	Newcomers win by starting at the bottom: simpler and cheaper for customers the leaders ignore, then moving up.	Новичок побеждает, заходя снизу: проще и дешевле для клиентов, которых лидеры не замечают, а потом поднимается выше.
+enc.five_forces.title	Five Forces	Пять сил Портера
+enc.five_forces.body	An industry's profit is set by five forces: rivals, new entrants, substitutes, buyer power and supplier power. Before you scale, check which force will eat your margin.	Прибыль отрасли задают пять сил: конкуренты, новые игроки, заменители, сила покупателей и сила поставщиков. Перед ростом проверь, какая сила съест твою маржу.
+enc.disciplined_e.title	Disciplined Entrepreneurship	Дисциплинированное предпринимательство
+enc.disciplined_e.body	24 steps grouped into six questions: who is your customer, what do you do for them, how do they buy, how do you make money, how do you build it, how do you scale.	24 шага в шести вопросах: кто клиент, что ты для него делаешь, как он покупает, как ты зарабатываешь, как строишь продукт, как растёшь.
+enc.beachhead.title	Beachhead market	Рынок-плацдарм
+enc.beachhead.body	Pick ONE small market you can dominate first, win it, then use it as a base for the next one. A café 'for everyone' wins no one.	Сначала выбери ОДИН маленький рынок, где можешь победить, займи его и используй как базу для следующего. Кафе «для всех» не нужно никому.
+enc.ltv_cac.title	LTV and customer acquisition cost	LTV и стоимость привлечения клиента
+enc.ltv_cac.body	What a customer brings over their whole life must clearly beat what it costs to win them; a common guide is at least three times more.	Сколько клиент приносит за всё время, должно заметно превышать, сколько стоит его привлечь; частый ориентир — минимум в три раза.
+enc.customer_dev.title	Customer development	Развитие клиентов
+enc.customer_dev.body	Get out of the building: test every guess by talking to customers before you build. Discovery, validation, creation, company building.	Выйди из офиса: проверяй каждую догадку разговором с клиентами, прежде чем строить. Поиск, проверка, привлечение, построение компании.
+enc.lean_startup.title	Lean Startup	Бережливый стартап
+enc.lean_startup.body	Build the smallest thing that tests a guess, measure, learn, then keep going or pivot. Speed of learning beats size of plan.	Сделай минимальную вещь, которая проверяет догадку, измерь, сделай вывод: продолжай или разворачивайся. Скорость обучения важнее размера плана.
+enc.blue_ocean.title	Blue Ocean (ERRC grid)	Голубой океан (сетка ERRC)
+enc.blue_ocean.body	Do not fight rivals in a red ocean; make your own space. Decide what to Eliminate, Reduce, Raise and Create.	Не дерись с конкурентами в «красном океане» — создай своё пространство. Реши, что Убрать, Сократить, Усилить и Создать.
+enc.good_strategy.title	Good strategy	Хорошая стратегия
+enc.good_strategy.body	A real strategy has three parts: a diagnosis of what is going on, a guiding policy, and coherent actions. Goals and slogans are not a strategy.	Настоящая стратегия из трёх частей: диагноз ситуации, руководящая политика и согласованные действия. Цели и лозунги — не стратегия.
+enc.effectuation.title	Effectuation	Эффектуация
+enc.effectuation.body	Expert founders start from what they have (who they are, what they know, whom they know), risk only what they can afford to lose, and turn surprises into opportunities.	Опытные основатели начинают с того, что есть (кто я, что знаю, кого знаю), рискуют только тем, что могут позволить себе потерять, и превращают сюрпризы в возможности.
+enc.search_fund.title	Search fund	Поисковый фонд
+enc.search_fund.body	Instead of starting from zero, a young CEO raises money to find and buy one good small company, then runs and grows it.	Вместо старта с нуля молодой CEO привлекает деньги, чтобы найти и купить одну хорошую маленькую компанию, а потом управлять ею и растить.
+enc.business_model_canvas.title	Business Model Canvas	Канва бизнес-модели
+enc.business_model_canvas.body	One page, nine boxes: customers, value, channels, relationships, revenue, resources, activities, partners, costs.	Одна страница, девять блоков: клиенты, ценность, каналы, отношения, доходы, ресурсы, действия, партнёры, затраты.
+enc.flywheel.title	Flywheel	Маховик
+enc.flywheel.body	Growth comes from a loop where each step feeds the next: more users → more sellers → lower prices → more users.	Рост идёт по кругу, где каждый шаг подпитывает следующий: больше покупателей → больше продавцов → ниже цены → больше покупателей.
+enc.customer_centricity.title	Customer centricity	Клиентоцентричность
+enc.customer_centricity.body	Customers are not equal: find the few who bring most of the value and build the business around keeping them.	Клиенты неравны: найди немногих, кто приносит основную ценность, и строй бизнес вокруг того, чтобы их удержать.
+enc.revenue_profit.title	Revenue vs profit	Выручка и прибыль
+enc.revenue_profit.body	Revenue is all the money that comes in. Profit is what is left after every cost and tax.	Выручка — все деньги, которые пришли. Прибыль — то, что осталось после всех расходов и налогов.
+enc.margin.title	Margin	Маржа
+enc.margin.body	The share of each sale you keep. A 20% margin means $20 of every $100 stays with you.	Доля каждой продажи, которая остаётся тебе. Маржа 20% — из каждых $100 тебе остаётся $20.
+enc.unit_economics.title	Unit economics	Юнит-экономика
+enc.unit_economics.body	Profit or loss on one unit (a cup, an order, a customer). If one unit loses money, more units lose more.	Прибыль или убыток с одной единицы (чашки, заказа, клиента). Если одна единица в минусе, больше единиц — больше минус.
+enc.break_even.title	Break-even	Точка безубыточности
+enc.break_even.body	The sales level where income covers all costs. Below it you lose money, above it you earn.	Объём продаж, при котором доход покрывает все расходы. Ниже — убыток, выше — прибыль.
+enc.cash_gap.title	Cash gap	Кассовый разрыв
+enc.cash_gap.body	Bills arrive before the money does. Profitable businesses die from cash gaps.	Счета приходят раньше денег. Прибыльные бизнесы умирают от кассовых разрывов.
+enc.recurring_revenue.title	Recurring revenue	Регулярная выручка
+enc.recurring_revenue.body	Money that comes back every month (subscriptions, contracts). Buyers pay much more for it than for one-off sales.	Деньги, которые приходят каждый месяц (подписки, договоры). Покупатели платят за неё гораздо больше, чем за разовые продажи.
+enc.valuation_multiple.title	Valuation multiple	Мультипликатор оценки
+enc.valuation_multiple.body	A company is worth its yearly profit times a multiple. Small firms sell for about 2–3×, bigger ones for 5× and more.	Компания стоит годовую прибыль, умноженную на мультипликатор. Малые продаются примерно за 2–3×, крупные — за 5× и больше.
+enc.dilution.title	Dilution	Размытие доли
+enc.dilution.body	Selling part of your company for investment: a smaller slice of a bigger pie. A typical round takes about 15–20%.	Продаёшь часть компании за инвестиции: меньший кусок большего пирога. Обычный раунд — около 15–20%.
+enc.franchise_royalty.title	Franchise royalty	Роялти франшизы
+enc.franchise_royalty.body	Franchisees pay an entry fee and a share of revenue (often 4–8%) for your brand and system.	Франчайзи платят вступительный взнос и долю выручки (часто 4–8%) за твой бренд и систему.
+enc.roll_up.title	Roll-up	Roll-up (скупка)
+enc.roll_up.body	Buying many small companies at low multiples and combining them into one bigger, more valuable company.	Покупка многих малых компаний по низким мультипликаторам и объединение их в одну крупную, более дорогую.
+enc.ipo.title	IPO	IPO
+enc.ipo.body	First sale of a company's shares on the stock market. Costs about 8–12% of the money raised; insiders usually cannot sell for 90–180 days.	Первая продажа акций компании на бирже. Стоит около 8–12% привлечённых денег; основатели обычно не могут продавать акции 90–180 дней.
+enc.cap_rate.title	Cap rate	Ставка капитализации
+enc.cap_rate.body	A building's yearly net rent divided by its price. A 6% cap rate means $6 of rent per $100 of price.	Годовая чистая аренда здания, делённая на его цену. Ставка 6% — $6 аренды на каждые $100 цены.
+enc.compounding.title	Compounding	Сложный процент
+enc.compounding.body	Returns that earn returns. Time is the main ingredient: start early, do not interrupt it.	Доход, который приносит доход. Главный ингредиент — время: начни рано и не прерывай.
+enc.ponzi.title	Ponzi scheme	Финансовая пирамида (Понци)
+enc.ponzi.body	Old investors are paid with new investors' money; there is no real business behind it.	Старым вкладчикам платят деньгами новых; настоящего бизнеса нет.
+enc.ponzi.flags	Guaranteed high returns, little risk, secret strategy, pressure to bring friends.	Гарантированный высокий доход, «без риска», секретная стратегия, давление привести друзей.
+enc.ponzi.cost	It always collapses. Organizers go to prison; investors lose most of their money and can be forced to return 'profits'.	Всегда рушится. Организаторы садятся в тюрьму, вкладчики теряют почти всё, а «прибыль» могут заставить вернуть.
+enc.mlm.title	Multi-level marketing	Сетевой маркетинг (MLM)
+enc.mlm.body	You earn mostly by recruiting others and buying stock yourself, not by selling to real customers.	Зарабатываешь в основном на приглашении других и собственных закупках, а не на продажах реальным клиентам.
+enc.mlm.flags	Starter kits, monthly purchase quotas, talk of 'financial freedom', income mostly from recruits.	Стартовые наборы, обязательные ежемесячные закупки, разговоры о «финансовой свободе», доход в основном с приглашённых.
+enc.mlm.cost	Most participants lose money; when pay comes from recruiting, it is an illegal pyramid.	Большинство участников теряют деньги; если доход идёт от вербовки — это незаконная пирамида.
+enc.fake_reviews.title	Fake reviews	Фальшивые отзывы
+enc.fake_reviews.body	Buying or writing reviews to look more popular than you are.	Покупать или писать отзывы, чтобы казаться популярнее, чем ты есть.
+enc.fake_reviews.flags	Review-for-pay offers, 'five stars for a discount', staff writing reviews.	Предложения «отзыв за деньги», «пять звёзд за скидку», отзывы от сотрудников.
+enc.fake_reviews.cost	Banned by the US FTC rule of 2024: civil fines per violation, delisting from platforms, lost trust.	Запрещено правилом FTC США 2024 года: штрафы за каждое нарушение, удаление с площадок, потеря доверия.
+enc.cash_payroll.title	Cash under the table	Зарплата в конверте
+enc.cash_payroll.body	Paying staff in cash with no payroll taxes to save money.	Платить людям наличными без налогов, чтобы сэкономить.
+enc.cash_payroll.flags	'Everyone does it', no pay slips, cash envelopes, no records.	«Все так делают», нет расчётных листов, конверты, никаких записей.
+enc.cash_payroll.cost	Back taxes, penalties and personal liability for the owner; one unhappy worker can report it.	Доначисление налогов, штрафы и личная ответственность владельца; хватит одного обиженного сотрудника.
+enc.misclassification.title	Fake contractors	Фиктивные подрядчики
+enc.misclassification.body	Calling employees 'contractors' to skip benefits, overtime and taxes.	Называть сотрудников «подрядчиками», чтобы не платить льготы, сверхурочные и налоги.
+enc.misclassification.flags	They work your hours, with your tools, only for you, but sign contractor papers.	Работают по твоему графику, твоими инструментами, только на тебя, но подписывают договор подряда.
+enc.misclassification.cost	Back wages, overtime, taxes and fines from labor regulators; class lawsuits.	Доплата зарплат, сверхурочных, налогов и штрафы трудовой инспекции; коллективные иски.
+enc.counterfeit.title	Counterfeit goods	Подделки
+enc.counterfeit.body	Selling fakes of famous brands as real.	Продавать копии известных брендов как настоящие.
+enc.counterfeit.flags	Prices far below market, 'factory overruns', no proof of origin.	Цена намного ниже рынка, «остатки с фабрики», нет документов о происхождении.
+enc.counterfeit.cost	Seizure of goods, account bans, lawsuits from brands and criminal charges.	Изъятие товара, бан аккаунтов, иски брендов и уголовные дела.
+enc.guru_course.title	'Get rich' course	Курс «как разбогатеть»
+enc.guru_course.body	A guru sells a course or 'business in a box' promising easy money.	Гуру продаёт курс или «готовый бизнес» с обещанием лёгких денег.
+enc.guru_course.flags	Rented luxury, screenshots of income, countdown timers, upsells to ever pricier 'mentorship'.	Арендованная роскошь, скриншоты доходов, таймеры «осталось 2 места», допродажа всё более дорогого «наставничества».
+enc.guru_course.cost	The guru earns from selling the course, not from the method; buyers rarely earn it back.	Гуру зарабатывает на продаже курса, а не на методе; покупатели редко отбивают деньги.
+enc.rug_pull.title	Crypto rug pull	Криптоскам (rug pull)
+enc.rug_pull.body	Creators hype a token, then sell everything and vanish.	Создатели раскручивают токен, а потом всё продают и исчезают.
+enc.rug_pull.flags	Anonymous team, locked selling, influencer hype, promises of 100×.	Анонимная команда, запрет на продажу, хайп у блогеров, обещания «в 100 раз».
+enc.rug_pull.cost	Holders lose everything; organizers face fraud charges when found.	Держатели теряют всё; организаторам грозят обвинения в мошенничестве, когда их находят.
+enc.ceo_fraud.title	Fake boss / invoice fraud	Фальшивый начальник / счёт
+enc.ceo_fraud.body	Criminals pose as your boss or supplier and ask for an urgent payment to a new account.	Мошенники выдают себя за руководителя или поставщика и просят срочно оплатить на новый счёт.
+enc.ceo_fraud.flags	Urgency, secrecy, changed bank details, a slightly wrong email address.	Срочность, секретность, сменившиеся реквизиты, чуть изменённый адрес почты.
+enc.ceo_fraud.cost	One of the costliest crimes against businesses; money sent is rarely recovered. Always confirm by phone.	Одно из самых дорогих преступлений против бизнеса; деньги почти не возвращаются. Всегда перепроверяй звонком.
+enc.franchise_scam.title	Franchise scam	Франшиза-обманка
+enc.franchise_scam.body	A 'franchise' that sells you the right to fail: no real support, inflated earnings claims.	«Франшиза», которая продаёт право прогореть: поддержки нет, доходы преувеличены.
+enc.franchise_scam.flags	No disclosure document, pressure to sign fast, earnings promises without proof, unhappy past owners.	Нет документа раскрытия, давят подписать быстрее, обещания дохода без доказательств, недовольные бывшие владельцы.
+enc.franchise_scam.cost	You pay the fee and supplies, the brand gives nothing; read the disclosure and call past franchisees.	Платишь взнос и закупки, а бренд ничего не даёт; читай раскрытие и звони бывшим франчайзи.
+enc.loan_shark.title	Loan shark	Ростовщик
+enc.loan_shark.body	Fast cash with huge interest and threats when you are late.	Быстрые деньги под огромный процент и угрозы при просрочке.
+enc.loan_shark.flags	No paperwork, 'no credit check', weekly interest, pressure and intimidation.	Без документов, «без проверки кредитной истории», проценты в неделю, давление и запугивание.
+enc.loan_shark.cost	Debt grows faster than any business can pay; illegal lending and threats are crimes — go to a bank, credit union or SBA lender.	Долг растёт быстрее, чем бизнес может платить; незаконное кредитование и угрозы — преступление. Иди в банк, кредитный союз или к кредитору SBA.
+lib.title	Business library	Библиотека бизнесов
+lib.subtitle	Real businesses from $0 to $1B, step by step	Реальные бизнесы от $0 до $1B, ступень за ступенью
+lib.disclaimer	Numbers are typical ranges from public data and estimates, not promises. This is a simulation, not financial advice.	Цифры — типичные диапазоны из открытых данных и оценки, а не обещания. Это симуляция, а не финансовый совет.
+lib.tier.label	Step {0}	Ступень {0}
+lib.tier.locked	Opens at net worth {0}	Откроется при капитале {0}
+lib.tier.gap	{0} to the next step	До следующей ступени: {0}
+lib.field.start	Start	Старт
+lib.field.margin	Margin	Маржа
+lib.field.payback	Pays back in	Окупается за
+lib.field.months	{0} mo	{0} мес
+lib.field.risk	Risk	Риск
+lib.field.trend_now	Promise today	Перспектива сегодня
+lib.field.trend_2030	Promise by 2030	Перспектива к 2030
+lib.field.skills	Skills	Навыки
+lib.field.first	First step	Первый шаг
+lib.field.grows	Grows into	Вырастает в
+lib.promising.now	Most promising now	Самое перспективное сейчас
+lib.promising.future	Most promising by 2030	Самое перспективное к 2030
+lib.paths.title	Real paths to a billion	Реальные пути к миллиарду
+lib.paths.progress	{0} of {1} steps	{0} из {1} шагов
+lib.paths.honesty	Paths to $1B are rare even with the right moves; famous examples are survivors. The game shows the mechanics, not a guarantee.	Путь к $1B редок даже при верных решениях; известные примеры — выжившие. Игра показывает механику, а не гарантию.
+enc.title	Businessman's encyclopedia	Энциклопедия бизнесмена
+enc.kind.framework	Methods of top business schools	Методы топовых бизнес-школ
+enc.kind.term	Terms	Термины
+enc.kind.scheme	Schemes and scams	Схемы и мошенники
+enc.scheme.gray	Gray scheme	Серая схема
+enc.scheme.black	Illegal	Незаконно
+enc.scheme.scam	Scam	Мошенничество
+enc.flags	Red flags	Тревожные признаки
+enc.cost	Real consequences	Реальные последствия
+enc.source	Source	Источник
+advisor.title	Raccoon's advice	Совет енота
+advisor.intro	I tested these so you don't have to. Here is what fits you right now.	Я это всё проверил на себе, чтобы тебе не пришлось. Вот что подходит тебе прямо сейчас.
+advisor.horizon.now	Money now	Деньги сейчас
+advisor.horizon.future	Bet on 2030	Ставка на 2030
+advisor.verdict.go	Go for it	Бери
+advisor.verdict.stretch	Doable with one fix	Можно, если исправить одно
+advisor.verdict.not_yet	Not yet	Пока рано
+advisor.reason.affordable	You can afford the full start.	Тебе хватает денег на полный старт.
+advisor.reason.lean_start	Start lean: you can cover the minimum, not the full set-up.	Начни скромно: хватает на минимум, но не на полный запуск.
+advisor.reason.save_up	You can't cover even the minimum start yet: save up first.	Пока не хватает даже на минимальный старт: сначала накопи.
+advisor.reason.skills_fit	Your skills already fit.	Твои навыки уже подходят.
+advisor.reason.skill_gap	You're missing some skills: take the lessons first.	Не хватает навыков: сначала пройди уроки.
+advisor.reason.hot_now	Strong demand right now.	Сильный спрос прямо сейчас.
+advisor.reason.future_wave	Riding a wave that grows toward 2030.	Это волна, которая растёт к 2030.
+advisor.reason.fading	This market is shrinking by 2030: use it as a stepping stone.	К 2030 этот рынок сжимается: используй его как ступеньку.
+advisor.reason.too_risky	Riskier than you said you're comfortable with.	Рискованнее, чем ты готов.
+advisor.reason.fast_payback	Pays back within six months.	Окупается за полгода.
+advisor.reason.playable	You can run this business in the game right now.	Этот бизнес можно вести в игре прямо сейчас.
