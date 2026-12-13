@@ -107,6 +107,8 @@ namespace UnpaidCeo.Core.Content
                 if (st.Choices == null || st.Choices.Count == 0) r.Errors.Add($"storylet {st.Id}: needs at least one choice");
             }
 
+            UnpaidCeo.Core.Library.LibraryValidator.Validate(db.Library, db.Industries.Keys.ToList(), db.Lessons.Keys.ToList(), r.Errors);
+
             return r;
         }
     }

@@ -2386,6 +2386,1362 @@ MonoBehaviour:
     m_Localized: "A money date this week \u2014 check the calendar"
     m_Metadata:
       m_Items: []
+  - m_Id: 1800877445734404
+    m_Localized: "Side hustle"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734405
+    m_Localized: "Start with what you have: time, a phone and skills. Goal: first income and first lessons."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734406
+    m_Localized: "Micro business"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734407
+    m_Localized: "Your first real business: small money in, every mistake is cheap."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734408
+    m_Localized: "Small business"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734409
+    m_Localized: "Staff, equipment, loans: now systems matter more than your own hands."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734410
+    m_Localized: "Company"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734411
+    m_Localized: "Repeatable model, managers, monthly revenue. You start being a CEO, not a worker."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734412
+    m_Localized: "Corporation"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734413
+    m_Localized: "Valuation, investors, franchises, acquisitions: you grow on other people's capital."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734414
+    m_Localized: "Empire"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734415
+    m_Localized: "Holdings, platforms, IPO, deep tech: bets measured in hundreds of millions."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734416
+    m_Localized: "Billionaires' club"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734417
+    m_Localized: "You made it. Now protect it, pass it on and back the next founders."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734418
+    m_Localized: "AI freelancer"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734419
+    m_Localized: "Do writing, design or data jobs with AI tools for small clients: companies pay for speed, not for hours."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734420
+    m_Localized: "Pick one job (e.g. product photos for local shops) and sell it to 10 businesses on your street."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734421
+    m_Localized: "Prices fall as everyone gets the same tools: niche down or sell results, not tasks."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734422
+    m_Localized: "Delivery gigs"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734423
+    m_Localized: "Food and parcel delivery through apps: money from day one, no boss, no start-up cost."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734424
+    m_Localized: "Track every expense (fuel, phone, repairs): your real hourly rate is lower than the app shows."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734425
+    m_Localized: "Robots and self-driving delivery squeeze this by 2030; it is a launch pad, not a career."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734426
+    m_Localized: "Resale flipping"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734427
+    m_Localized: "Buy cheap at thrift stores and sales, sell online: the second-hand market keeps growing."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734428
+    m_Localized: "Flip 20 items in one category, write down buy price, sell price and days to sell."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734429
+    m_Localized: "Fakes: one counterfeit item can get your account banned and bring a lawsuit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734430
+    m_Localized: "UGC creator"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734431
+    m_Localized: "Brands pay for short honest videos with their product to run as ads: no big following needed."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734432
+    m_Localized: "Film 5 sample videos for products you already own and send them to 30 small brands."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734433
+    m_Localized: "Paid reviews without a clear 'ad' label break advertising rules."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734434
+    m_Localized: "Online tutor"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734435
+    m_Localized: "Teach what you know over video: exams, languages, coding. AI makes a good tutor faster, not useless."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734436
+    m_Localized: "Find 3 students through parents' groups and ask what result they are paying for."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734437
+    m_Localized: "Your time is the ceiling: grow by group lessons or by turning your method into a product."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734438
+    m_Localized: "Help for seniors"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734439
+    m_Localized: "Tech help, errands and company for older people: the population is aging fast and families are busy."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734440
+    m_Localized: "Offer a 'phone and tablet set-up' visit to 5 families you know and ask what else they need."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734441
+    m_Localized: "Trust is everything: background checks and clear prices from day one."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734442
+    m_Localized: "Coffee cart"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734443
+    m_Localized: "A cart at a busy spot: low rent, fast cash, and a lesson in unit economics every morning."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734444
+    m_Localized: "Count passers-by at three spots for an hour each before you pick one."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734445
+    m_Localized: "Weather, permits and a bad spot can sink it; cost per cup decides everything."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734446
+    m_Localized: "Cleaning service"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734447
+    m_Localized: "Homes and offices: steady repeat demand, cheap to start, easy to add crews."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734448
+    m_Localized: "Do the first 10 jobs yourself and time every task: that becomes your price list."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734449
+    m_Localized: "Paying crews off the books or as fake contractors leads to back taxes and fines."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734450
+    m_Localized: "Mobile car detailing"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734451
+    m_Localized: "You come to the car, at home or at work: people pay to save the trip."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734452
+    m_Localized: "Post before/after photos in 3 local groups and sign up 2 office parking lots."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734453
+    m_Localized: "Weather and water rules; growth needs systems, not just your own hands."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734454
+    m_Localized: "AI automation agency"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734455
+    m_Localized: "Set up AI assistants, chatbots and automations for local businesses: they want the gains but lack the time."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734456
+    m_Localized: "Pick one industry (dentists, realtors) and automate one painful task for a first client at a discount."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734457
+    m_Localized: "Clients churn when tools change; win with monthly support and measured savings."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734458
+    m_Localized: "Short-video studio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734459
+    m_Localized: "Shoot and edit short videos for local brands every month: everyone needs content, few can make it."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734460
+    m_Localized: "Make one free month for a caf\u00E9 you like and publish the numbers it got."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734461
+    m_Localized: "Platforms change rules overnight; never depend on one app."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734462
+    m_Localized: "EV charger installer"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734463
+    m_Localized: "Install home and workplace chargers: electric cars keep spreading and every one needs a plug."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734464
+    m_Localized: "Get licensed (or partner with a licensed electrician) and team up with 2 car dealers."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734465
+    m_Localized: "Needs a license and insurance; incentives and car sales can swing with politics."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734466
+    m_Localized: "Food truck"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734467
+    m_Localized: "A kitchen on wheels: test a menu and locations before you ever sign a lease."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734468
+    m_Localized: "Run 4 weekends at markets and events before buying: rent a truck first."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734469
+    m_Localized: "Thin margins, repairs and seasons: know your break-even day by day."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734470
+    m_Localized: "Resale store"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734471
+    m_Localized: "A curated second-hand shop, online and offline: people want brands for less and less waste."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734472
+    m_Localized: "Pick one niche (sneakers, kids' clothes, vintage) and stock it from 3 sources."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734473
+    m_Localized: "Stock that does not sell eats your cash; authenticate every branded item."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734474
+    m_Localized: "Box truck logistics"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734475
+    m_Localized: "Last-mile and business deliveries with your own truck: online shopping keeps every truck busy."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734476
+    m_Localized: "Line up 2 steady business clients before you buy the truck."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734477
+    m_Localized: "Clients pay in 30\u201360 days while fuel is paid today: plan for the cash gap."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734478
+    m_Localized: "Home care agency"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734479
+    m_Localized: "Caregivers who help seniors at home: one of the fastest-growing kinds of jobs as the population ages."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734480
+    m_Localized: "Learn your state's licensing rules and sign one hospital or clinic as a referral partner."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734481
+    m_Localized: "Licensing, staff turnover and how workers are classified decide whether you survive."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734482
+    m_Localized: "Solar and heat pump installer"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734483
+    m_Localized: "Put panels and heat pumps on homes: power bills rise and electrification keeps going."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734484
+    m_Localized: "Start as a subcontractor for an established installer to learn costs and permits."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734485
+    m_Localized: "Subsidies change with politics: a business that only works with subsidies is fragile."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734486
+    m_Localized: "Recovery studio"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734487
+    m_Localized: "Sauna, cold plunge and stretching by membership: wellness spending keeps growing."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734488
+    m_Localized: "Pre-sell 50 memberships before you sign the lease."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734489
+    m_Localized: "Fads fade and leases do not: memberships must cover rent before you open."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734490
+    m_Localized: "Micro-SaaS"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734491
+    m_Localized: "Small software for one narrow group that pays monthly: recurring revenue is what buyers value most."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734492
+    m_Localized: "Interview 20 people from one niche about their most annoying task before writing code."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734493
+    m_Localized: "Most software products never find paying users: test demand first, build second."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734494
+    m_Localized: "Caf\u00E9 chain"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734495
+    m_Localized: "Turn one working caf\u00E9 into a chain with a recipe book anyone can follow."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734496
+    m_Localized: "Write down every process of your best location until a new manager can run it alone."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734497
+    m_Localized: "Opening too fast before the model works everywhere is how chains die."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734498
+    m_Localized: "Fulfillment warehouse"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734499
+    m_Localized: "Store, pack and ship for online brands: they grow, you grow with them."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734500
+    m_Localized: "Sign 5 small online brands before leasing space; start in a shared warehouse."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734501
+    m_Localized: "Big fixed costs: an empty warehouse burns cash fast."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734502
+    m_Localized: "IT and cybersecurity for small business"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734503
+    m_Localized: "Monthly IT and security for offices without an IT team: attacks on small firms keep rising."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734504
+    m_Localized: "Offer a free security check to 10 local offices and fix what you find for a monthly fee."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734505
+    m_Localized: "One breach on your watch can end the company: insurance and certifications first."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734506
+    m_Localized: "Electrical contractor for data centers"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734507
+    m_Localized: "Wire data centers, substations and factories: AI's hunger for power has made electricians scarce."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734508
+    m_Localized: "Hire 2 licensed masters and bid on subcontracts under a big general contractor."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734509
+    m_Localized: "Big projects pay late and penalties are harsh; one bad bid can wipe a year."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734510
+    m_Localized: "Direct-to-consumer brand"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734511
+    m_Localized: "Your own product sold online straight to customers: higher margins, but you buy every customer."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734512
+    m_Localized: "Sell 100 units through pre-orders before you order inventory."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734513
+    m_Localized: "If a customer costs more to win than they bring, growth burns the company."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734514
+    m_Localized: "Vertical AI software"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734515
+    m_Localized: "AI agents built for one industry (clinics, law, logistics) that do real work: the hottest software market of the decade."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734516
+    m_Localized: "Own one industry's workflow end to end and charge for results, then raise a round to scale sales."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734517
+    m_Localized: "Big tech can copy features: your moat is industry data, integrations and trust."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734518
+    m_Localized: "Home services roll-up"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734519
+    m_Localized: "Buy local HVAC, plumbing and electrical firms whose owners retire: small firms sell cheap, a big group is worth more."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734520
+    m_Localized: "Buy one profitable firm with an SBA-style loan and keep its best people."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734521
+    m_Localized: "Debt and integration: buy too fast and one bad deal sinks the group."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734522
+    m_Localized: "Franchise network"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734523
+    m_Localized: "Others open your concept with their money and pay you royalties from revenue."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734524
+    m_Localized: "Prove the model in 3\u20135 own locations, then write an honest franchise disclosure."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734525
+    m_Localized: "Bad franchisees hurt the whole brand; royalties come from revenue, not profit, so partners must earn."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734526
+    m_Localized: "Commercial property"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734527
+    m_Localized: "Own warehouses and shops and collect rent: slow, steady and leveraged."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734528
+    m_Localized: "Buy the building your own business rents, with 25\u201335% down."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734529
+    m_Localized: "Interest rates and empty units: too much debt turns a calm asset into a trap."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734530
+    m_Localized: "Battery energy storage"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734531
+    m_Localized: "Big batteries that buy cheap power and sell it at peak: grids need them for solar, wind and data centers."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734532
+    m_Localized: "Partner on one small project with a utility contract before building your own."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734533
+    m_Localized: "Huge upfront capital and grid rules; returns depend on long contracts."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734534
+    m_Localized: "Clinic network"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734535
+    m_Localized: "Outpatient and telehealth clinics for a specific need: care is moving out of hospitals."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734536
+    m_Localized: "Open one clinic for one clear need (physical therapy, senior care) and measure patient results."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734537
+    m_Localized: "Heavy regulation and insurance payments; doctors and trust are the real assets."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734538
+    m_Localized: "Public company (IPO)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734539
+    m_Localized: "Sell new shares on the stock market: the public pays the highest price per dollar of profit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734540
+    m_Localized: "Hit steady, predictable profit and hire bankers; plan for a lock-up after listing."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734541
+    m_Localized: "Every quarter is judged in public; banks and costs take 8\u201312% of what you raise."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734542
+    m_Localized: "Holding company"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734543
+    m_Localized: "Own many profitable businesses and reinvest their cash into more: compounding at company scale."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734544
+    m_Localized: "Set one rule for what you buy and at what price, and never break it in a hot market."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734545
+    m_Localized: "Overpaying in a hot market is the classic holding mistake."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734546
+    m_Localized: "Marketplace platform"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734547
+    m_Localized: "Connect buyers and sellers and take a cut: each new user makes it more useful for the rest."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734548
+    m_Localized: "Win one city or one category so completely that both sides come to you."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734549
+    m_Localized: "Chicken-and-egg start and fraud on the platform; burning cash on growth can kill it."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734550
+    m_Localized: "AI infrastructure"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734551
+    m_Localized: "Data centers, chips and power for AI: the biggest capital wave of the decade."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734552
+    m_Localized: "Secure power and land first: in this market electricity is the bottleneck."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734553
+    m_Localized: "Billions in debt and a market that can overbuild: timing is everything."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734554
+    m_Localized: "Health and longevity biotech"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734555
+    m_Localized: "Drugs and therapies for aging and chronic disease: huge demand from an aging, richer world."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734556
+    m_Localized: "Fund one clear test with a measurable result before building a big lab."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734557
+    m_Localized: "Most drugs fail trials; years of losses before any revenue."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734558
+    m_Localized: "Drones and autonomy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734559
+    m_Localized: "Drones and autonomous systems for inspection, delivery, farming and defense."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734560
+    m_Localized: "Win one paying civil customer (power-line inspection, farms) before chasing big contracts."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734561
+    m_Localized: "Export rules, government budgets and ethics; long sales cycles."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734562
+    m_Localized: "Venture fund"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734563
+    m_Localized: "Back young companies with your money and experience: a few big wins pay for all the misses."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734564
+    m_Localized: "Invest small amounts in 20 founders you understand before raising money from others."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734565
+    m_Localized: "Most startups fail; you lose other people's money if you chase hype."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734566
+    m_Localized: "Family office and giving"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734567
+    m_Localized: "Protect the fortune, pass it on wisely and give back: the last stage of the game."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734568
+    m_Localized: "Write down what the money is for: family, causes, the next founders."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734569
+    m_Localized: "The biggest risk now is losing it: fraud, family fights and overconfidence."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734570
+    m_Localized: "Tech founder"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734571
+    m_Localized: "Sell a skill, turn it into a service, turn the service into software that pays monthly, raise money, go public. Most of today's new billionaires own stakes in software and AI companies."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734572
+    m_Localized: "Tobi L\u00FCtke opened an online snowboard shop; the shop software he wrote became Shopify."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734573
+    m_Localized: "Buy-and-build"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734574
+    m_Localized: "Learn a boring service business, then buy similar small firms cheaply and run them together: the same profit is worth more inside a bigger company."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734575
+    m_Localized: "Mark Leonard built Constellation Software by buying hundreds of small software firms and keeping them running."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734576
+    m_Localized: "Franchise builder"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734577
+    m_Localized: "Perfect one small food business, write it down as a system, then let others open it with their money."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734578
+    m_Localized: "Fred DeLuca opened a sandwich shop in 1965 with a $1,000 loan from family friend Peter Buck; it became Subway."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734579
+    m_Localized: "Property builder"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734580
+    m_Localized: "Start with trucks, move into warehouses, then own the buildings: rent and leverage compound for decades."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734581
+    m_Localized: "Donald Bren started as a homebuilder in the 1950s and later bought out the Irvine Company, one of America's largest landowners."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734582
+    m_Localized: "Brand builder"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734583
+    m_Localized: "Learn what makes people buy by making content, then sell your own product straight to them."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734584
+    m_Localized: "Sara Blakely started Spanx in 2000 with $5,000 of savings and owned all of it for years."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734585
+    m_Localized: "Energy transition"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734586
+    m_Localized: "Ride electrification from installing chargers to owning storage and power for data centers."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734587
+    m_Localized: "Robin Zeng founded CATL in 2011; it became the world's largest maker of electric-car batteries."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734588
+    m_Localized: "Care economy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734589
+    m_Localized: "Serve the aging population: from helping one family to running clinics."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734590
+    m_Localized: "Thomas Frist Jr. co-founded Hospital Corporation of America (HCA) in 1968 with his father and Jack Massey."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734591
+    m_Localized: "Marketplace founder"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734592
+    m_Localized: "Learn buying and selling yourself, then build the place where everyone else buys and sells."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734593
+    m_Localized: "Pierre Omidyar wrote eBay as a weekend side project in 1995."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734594
+    m_Localized: "Jobs to Be Done"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734595
+    m_Localized: "Customers 'hire' a product to make progress in a situation. Write it as: when [situation], I want [progress], so that [result]. People switch only when the push of the old way and the pull of the new beat their anxiety and habit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734596
+    m_Localized: "Disruptive innovation"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734597
+    m_Localized: "Newcomers win by starting at the bottom: simpler and cheaper for customers the leaders ignore, then moving up."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734598
+    m_Localized: "Five Forces"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734599
+    m_Localized: "An industry's profit is set by five forces: rivals, new entrants, substitutes, buyer power and supplier power. Before you scale, check which force will eat your margin."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734600
+    m_Localized: "Disciplined Entrepreneurship"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734601
+    m_Localized: "24 steps grouped into six questions: who is your customer, what do you do for them, how do they buy, how do you make money, how do you build it, how do you scale."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734602
+    m_Localized: "Beachhead market"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734603
+    m_Localized: "Pick ONE small market you can dominate first, win it, then use it as a base for the next one. A caf\u00E9 'for everyone' wins no one."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734604
+    m_Localized: "LTV and customer acquisition cost"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734605
+    m_Localized: "What a customer brings over their whole life must clearly beat what it costs to win them; a common guide is at least three times more."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734606
+    m_Localized: "Customer development"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734607
+    m_Localized: "Get out of the building: test every guess by talking to customers before you build. Discovery, validation, creation, company building."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734608
+    m_Localized: "Lean Startup"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734609
+    m_Localized: "Build the smallest thing that tests a guess, measure, learn, then keep going or pivot. Speed of learning beats size of plan."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734610
+    m_Localized: "Blue Ocean (ERRC grid)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734611
+    m_Localized: "Do not fight rivals in a red ocean; make your own space. Decide what to Eliminate, Reduce, Raise and Create."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734612
+    m_Localized: "Good strategy"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734613
+    m_Localized: "A real strategy has three parts: a diagnosis of what is going on, a guiding policy, and coherent actions. Goals and slogans are not a strategy."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734614
+    m_Localized: "Effectuation"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734615
+    m_Localized: "Expert founders start from what they have (who they are, what they know, whom they know), risk only what they can afford to lose, and turn surprises into opportunities."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734616
+    m_Localized: "Search fund"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734617
+    m_Localized: "Instead of starting from zero, a young CEO raises money to find and buy one good small company, then runs and grows it."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734618
+    m_Localized: "Business Model Canvas"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734619
+    m_Localized: "One page, nine boxes: customers, value, channels, relationships, revenue, resources, activities, partners, costs."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734620
+    m_Localized: "Flywheel"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734621
+    m_Localized: "Growth comes from a loop where each step feeds the next: more users \u2192 more sellers \u2192 lower prices \u2192 more users."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734622
+    m_Localized: "Customer centricity"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734623
+    m_Localized: "Customers are not equal: find the few who bring most of the value and build the business around keeping them."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734624
+    m_Localized: "Revenue vs profit"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734625
+    m_Localized: "Revenue is all the money that comes in. Profit is what is left after every cost and tax."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734626
+    m_Localized: "Margin"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734627
+    m_Localized: "The share of each sale you keep. A 20% margin means $20 of every $100 stays with you."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734628
+    m_Localized: "Unit economics"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734629
+    m_Localized: "Profit or loss on one unit (a cup, an order, a customer). If one unit loses money, more units lose more."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734630
+    m_Localized: "Break-even"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734631
+    m_Localized: "The sales level where income covers all costs. Below it you lose money, above it you earn."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734632
+    m_Localized: "Cash gap"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734633
+    m_Localized: "Bills arrive before the money does. Profitable businesses die from cash gaps."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734634
+    m_Localized: "Recurring revenue"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734635
+    m_Localized: "Money that comes back every month (subscriptions, contracts). Buyers pay much more for it than for one-off sales."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734636
+    m_Localized: "Valuation multiple"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734637
+    m_Localized: "A company is worth its yearly profit times a multiple. Small firms sell for about 2\u20133\u00D7, bigger ones for 5\u00D7 and more."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734638
+    m_Localized: "Dilution"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734639
+    m_Localized: "Selling part of your company for investment: a smaller slice of a bigger pie. A typical round takes about 15\u201320%."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734640
+    m_Localized: "Franchise royalty"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734641
+    m_Localized: "Franchisees pay an entry fee and a share of revenue (often 4\u20138%) for your brand and system."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734642
+    m_Localized: "Roll-up"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734643
+    m_Localized: "Buying many small companies at low multiples and combining them into one bigger, more valuable company."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734644
+    m_Localized: "IPO"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734645
+    m_Localized: "First sale of a company's shares on the stock market. Costs about 8\u201312% of the money raised; insiders usually cannot sell for 90\u2013180 days."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734646
+    m_Localized: "Cap rate"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734647
+    m_Localized: "A building's yearly net rent divided by its price. A 6% cap rate means $6 of rent per $100 of price."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734648
+    m_Localized: "Compounding"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734649
+    m_Localized: "Returns that earn returns. Time is the main ingredient: start early, do not interrupt it."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734650
+    m_Localized: "Ponzi scheme"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734651
+    m_Localized: "Old investors are paid with new investors' money; there is no real business behind it."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734652
+    m_Localized: "Guaranteed high returns, little risk, secret strategy, pressure to bring friends."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734653
+    m_Localized: "It always collapses. Organizers go to prison; investors lose most of their money and can be forced to return 'profits'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734654
+    m_Localized: "Multi-level marketing"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734655
+    m_Localized: "You earn mostly by recruiting others and buying stock yourself, not by selling to real customers."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734656
+    m_Localized: "Starter kits, monthly purchase quotas, talk of 'financial freedom', income mostly from recruits."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734657
+    m_Localized: "Most participants lose money; when pay comes from recruiting, it is an illegal pyramid."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734658
+    m_Localized: "Fake reviews"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734659
+    m_Localized: "Buying or writing reviews to look more popular than you are."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734660
+    m_Localized: "Review-for-pay offers, 'five stars for a discount', staff writing reviews."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734661
+    m_Localized: "Banned by the US FTC rule of 2024: civil fines per violation, delisting from platforms, lost trust."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734662
+    m_Localized: "Cash under the table"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734663
+    m_Localized: "Paying staff in cash with no payroll taxes to save money."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734664
+    m_Localized: "'Everyone does it', no pay slips, cash envelopes, no records."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734665
+    m_Localized: "Back taxes, penalties and personal liability for the owner; one unhappy worker can report it."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734666
+    m_Localized: "Fake contractors"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734667
+    m_Localized: "Calling employees 'contractors' to skip benefits, overtime and taxes."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734668
+    m_Localized: "They work your hours, with your tools, only for you, but sign contractor papers."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734669
+    m_Localized: "Back wages, overtime, taxes and fines from labor regulators; class lawsuits."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734670
+    m_Localized: "Counterfeit goods"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734671
+    m_Localized: "Selling fakes of famous brands as real."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734672
+    m_Localized: "Prices far below market, 'factory overruns', no proof of origin."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734673
+    m_Localized: "Seizure of goods, account bans, lawsuits from brands and criminal charges."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734674
+    m_Localized: "'Get rich' course"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734675
+    m_Localized: "A guru sells a course or 'business in a box' promising easy money."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734676
+    m_Localized: "Rented luxury, screenshots of income, countdown timers, upsells to ever pricier 'mentorship'."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734677
+    m_Localized: "The guru earns from selling the course, not from the method; buyers rarely earn it back."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734678
+    m_Localized: "Crypto rug pull"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734679
+    m_Localized: "Creators hype a token, then sell everything and vanish."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734680
+    m_Localized: "Anonymous team, locked selling, influencer hype, promises of 100\u00D7."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734681
+    m_Localized: "Holders lose everything; organizers face fraud charges when found."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734682
+    m_Localized: "Fake boss / invoice fraud"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734683
+    m_Localized: "Criminals pose as your boss or supplier and ask for an urgent payment to a new account."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734684
+    m_Localized: "Urgency, secrecy, changed bank details, a slightly wrong email address."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734685
+    m_Localized: "One of the costliest crimes against businesses; money sent is rarely recovered. Always confirm by phone."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734686
+    m_Localized: "Franchise scam"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734687
+    m_Localized: "A 'franchise' that sells you the right to fail: no real support, inflated earnings claims."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734688
+    m_Localized: "No disclosure document, pressure to sign fast, earnings promises without proof, unhappy past owners."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734689
+    m_Localized: "You pay the fee and supplies, the brand gives nothing; read the disclosure and call past franchisees."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734690
+    m_Localized: "Loan shark"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734691
+    m_Localized: "Fast cash with huge interest and threats when you are late."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734692
+    m_Localized: "No paperwork, 'no credit check', weekly interest, pressure and intimidation."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734693
+    m_Localized: "Debt grows faster than any business can pay; illegal lending and threats are crimes \u2014 go to a bank, credit union or SBA lender."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734694
+    m_Localized: "Business library"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734695
+    m_Localized: "Real businesses from $0 to $1B, step by step"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734696
+    m_Localized: "Numbers are typical ranges from public data and estimates, not promises. This is a simulation, not financial advice."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734697
+    m_Localized: "Step {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734698
+    m_Localized: "Opens at net worth {0}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734699
+    m_Localized: "{0} to the next step"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734700
+    m_Localized: "Start"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734701
+    m_Localized: "Margin"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734702
+    m_Localized: "Pays back in"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734703
+    m_Localized: "{0} mo"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734704
+    m_Localized: "Risk"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734705
+    m_Localized: "Promise today"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734706
+    m_Localized: "Promise by 2030"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734707
+    m_Localized: "Skills"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734708
+    m_Localized: "First step"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734709
+    m_Localized: "Grows into"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734710
+    m_Localized: "Most promising now"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734711
+    m_Localized: "Most promising by 2030"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734712
+    m_Localized: "Real paths to a billion"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734713
+    m_Localized: "{0} of {1} steps"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734714
+    m_Localized: "Paths to $1B are rare even with the right moves; famous examples are survivors. The game shows the mechanics, not a guarantee."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734715
+    m_Localized: "Businessman's encyclopedia"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734716
+    m_Localized: "Methods of top business schools"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734717
+    m_Localized: "Terms"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734718
+    m_Localized: "Schemes and scams"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734719
+    m_Localized: "Gray scheme"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734720
+    m_Localized: "Illegal"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734721
+    m_Localized: "Scam"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734722
+    m_Localized: "Red flags"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734723
+    m_Localized: "Real consequences"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734724
+    m_Localized: "Source"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734725
+    m_Localized: "Raccoon's advice"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734726
+    m_Localized: "I tested these so you don't have to. Here is what fits you right now."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734727
+    m_Localized: "Money now"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734728
+    m_Localized: "Bet on 2030"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734729
+    m_Localized: "Go for it"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734730
+    m_Localized: "Doable with one fix"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734731
+    m_Localized: "Not yet"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734732
+    m_Localized: "You can afford the full start."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734733
+    m_Localized: "Start lean: you can cover the minimum, not the full set-up."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734734
+    m_Localized: "You can't cover even the minimum start yet: save up first."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734735
+    m_Localized: "Your skills already fit."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734736
+    m_Localized: "You're missing some skills: take the lessons first."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734737
+    m_Localized: "Strong demand right now."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734738
+    m_Localized: "Riding a wave that grows toward 2030."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734739
+    m_Localized: "This market is shrinking by 2030: use it as a stepping stone."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734740
+    m_Localized: "Riskier than you said you're comfortable with."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734741
+    m_Localized: "Pays back within six months."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734742
+    m_Localized: "You can run this business in the game right now."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

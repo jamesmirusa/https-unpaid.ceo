@@ -2383,6 +2383,1362 @@ MonoBehaviour:
     m_Key: toast.money_week
     m_Metadata:
       m_Items: []
+  - m_Id: 1800877445734404
+    m_Key: lib.tier.0.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734405
+    m_Key: lib.tier.0.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734406
+    m_Key: lib.tier.1.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734407
+    m_Key: lib.tier.1.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734408
+    m_Key: lib.tier.2.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734409
+    m_Key: lib.tier.2.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734410
+    m_Key: lib.tier.3.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734411
+    m_Key: lib.tier.3.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734412
+    m_Key: lib.tier.4.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734413
+    m_Key: lib.tier.4.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734414
+    m_Key: lib.tier.5.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734415
+    m_Key: lib.tier.5.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734416
+    m_Key: lib.tier.6.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734417
+    m_Key: lib.tier.6.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734418
+    m_Key: lib.biz.ai_freelance.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734419
+    m_Key: lib.biz.ai_freelance.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734420
+    m_Key: lib.biz.ai_freelance.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734421
+    m_Key: lib.biz.ai_freelance.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734422
+    m_Key: lib.biz.delivery_gig.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734423
+    m_Key: lib.biz.delivery_gig.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734424
+    m_Key: lib.biz.delivery_gig.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734425
+    m_Key: lib.biz.delivery_gig.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734426
+    m_Key: lib.biz.resale_flip.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734427
+    m_Key: lib.biz.resale_flip.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734428
+    m_Key: lib.biz.resale_flip.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734429
+    m_Key: lib.biz.resale_flip.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734430
+    m_Key: lib.biz.ugc_creator.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734431
+    m_Key: lib.biz.ugc_creator.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734432
+    m_Key: lib.biz.ugc_creator.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734433
+    m_Key: lib.biz.ugc_creator.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734434
+    m_Key: lib.biz.online_tutor.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734435
+    m_Key: lib.biz.online_tutor.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734436
+    m_Key: lib.biz.online_tutor.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734437
+    m_Key: lib.biz.online_tutor.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734438
+    m_Key: lib.biz.senior_helper.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734439
+    m_Key: lib.biz.senior_helper.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734440
+    m_Key: lib.biz.senior_helper.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734441
+    m_Key: lib.biz.senior_helper.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734442
+    m_Key: lib.biz.coffee_cart.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734443
+    m_Key: lib.biz.coffee_cart.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734444
+    m_Key: lib.biz.coffee_cart.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734445
+    m_Key: lib.biz.coffee_cart.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734446
+    m_Key: lib.biz.cleaning_service.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734447
+    m_Key: lib.biz.cleaning_service.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734448
+    m_Key: lib.biz.cleaning_service.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734449
+    m_Key: lib.biz.cleaning_service.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734450
+    m_Key: lib.biz.mobile_detailing.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734451
+    m_Key: lib.biz.mobile_detailing.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734452
+    m_Key: lib.biz.mobile_detailing.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734453
+    m_Key: lib.biz.mobile_detailing.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734454
+    m_Key: lib.biz.ai_automation_agency.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734455
+    m_Key: lib.biz.ai_automation_agency.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734456
+    m_Key: lib.biz.ai_automation_agency.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734457
+    m_Key: lib.biz.ai_automation_agency.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734458
+    m_Key: lib.biz.content_studio.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734459
+    m_Key: lib.biz.content_studio.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734460
+    m_Key: lib.biz.content_studio.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734461
+    m_Key: lib.biz.content_studio.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734462
+    m_Key: lib.biz.ev_charger_install.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734463
+    m_Key: lib.biz.ev_charger_install.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734464
+    m_Key: lib.biz.ev_charger_install.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734465
+    m_Key: lib.biz.ev_charger_install.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734466
+    m_Key: lib.biz.food_truck.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734467
+    m_Key: lib.biz.food_truck.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734468
+    m_Key: lib.biz.food_truck.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734469
+    m_Key: lib.biz.food_truck.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734470
+    m_Key: lib.biz.resale_store.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734471
+    m_Key: lib.biz.resale_store.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734472
+    m_Key: lib.biz.resale_store.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734473
+    m_Key: lib.biz.resale_store.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734474
+    m_Key: lib.biz.box_truck_logistics.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734475
+    m_Key: lib.biz.box_truck_logistics.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734476
+    m_Key: lib.biz.box_truck_logistics.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734477
+    m_Key: lib.biz.box_truck_logistics.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734478
+    m_Key: lib.biz.home_care_agency.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734479
+    m_Key: lib.biz.home_care_agency.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734480
+    m_Key: lib.biz.home_care_agency.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734481
+    m_Key: lib.biz.home_care_agency.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734482
+    m_Key: lib.biz.solar_heatpump.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734483
+    m_Key: lib.biz.solar_heatpump.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734484
+    m_Key: lib.biz.solar_heatpump.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734485
+    m_Key: lib.biz.solar_heatpump.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734486
+    m_Key: lib.biz.recovery_studio.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734487
+    m_Key: lib.biz.recovery_studio.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734488
+    m_Key: lib.biz.recovery_studio.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734489
+    m_Key: lib.biz.recovery_studio.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734490
+    m_Key: lib.biz.micro_saas.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734491
+    m_Key: lib.biz.micro_saas.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734492
+    m_Key: lib.biz.micro_saas.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734493
+    m_Key: lib.biz.micro_saas.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734494
+    m_Key: lib.biz.coffee_franchise.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734495
+    m_Key: lib.biz.coffee_franchise.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734496
+    m_Key: lib.biz.coffee_franchise.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734497
+    m_Key: lib.biz.coffee_franchise.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734498
+    m_Key: lib.biz.fulfillment_warehouse.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734499
+    m_Key: lib.biz.fulfillment_warehouse.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734500
+    m_Key: lib.biz.fulfillment_warehouse.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734501
+    m_Key: lib.biz.fulfillment_warehouse.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734502
+    m_Key: lib.biz.cyber_msp.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734503
+    m_Key: lib.biz.cyber_msp.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734504
+    m_Key: lib.biz.cyber_msp.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734505
+    m_Key: lib.biz.cyber_msp.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734506
+    m_Key: lib.biz.dc_electrical.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734507
+    m_Key: lib.biz.dc_electrical.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734508
+    m_Key: lib.biz.dc_electrical.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734509
+    m_Key: lib.biz.dc_electrical.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734510
+    m_Key: lib.biz.dtc_brand.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734511
+    m_Key: lib.biz.dtc_brand.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734512
+    m_Key: lib.biz.dtc_brand.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734513
+    m_Key: lib.biz.dtc_brand.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734514
+    m_Key: lib.biz.vertical_ai_saas.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734515
+    m_Key: lib.biz.vertical_ai_saas.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734516
+    m_Key: lib.biz.vertical_ai_saas.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734517
+    m_Key: lib.biz.vertical_ai_saas.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734518
+    m_Key: lib.biz.hvac_rollup.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734519
+    m_Key: lib.biz.hvac_rollup.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734520
+    m_Key: lib.biz.hvac_rollup.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734521
+    m_Key: lib.biz.hvac_rollup.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734522
+    m_Key: lib.biz.franchise_network.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734523
+    m_Key: lib.biz.franchise_network.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734524
+    m_Key: lib.biz.franchise_network.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734525
+    m_Key: lib.biz.franchise_network.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734526
+    m_Key: lib.biz.commercial_property.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734527
+    m_Key: lib.biz.commercial_property.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734528
+    m_Key: lib.biz.commercial_property.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734529
+    m_Key: lib.biz.commercial_property.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734530
+    m_Key: lib.biz.battery_storage.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734531
+    m_Key: lib.biz.battery_storage.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734532
+    m_Key: lib.biz.battery_storage.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734533
+    m_Key: lib.biz.battery_storage.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734534
+    m_Key: lib.biz.clinic_network.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734535
+    m_Key: lib.biz.clinic_network.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734536
+    m_Key: lib.biz.clinic_network.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734537
+    m_Key: lib.biz.clinic_network.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734538
+    m_Key: lib.biz.ipo_company.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734539
+    m_Key: lib.biz.ipo_company.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734540
+    m_Key: lib.biz.ipo_company.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734541
+    m_Key: lib.biz.ipo_company.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734542
+    m_Key: lib.biz.holding_company.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734543
+    m_Key: lib.biz.holding_company.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734544
+    m_Key: lib.biz.holding_company.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734545
+    m_Key: lib.biz.holding_company.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734546
+    m_Key: lib.biz.marketplace_platform.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734547
+    m_Key: lib.biz.marketplace_platform.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734548
+    m_Key: lib.biz.marketplace_platform.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734549
+    m_Key: lib.biz.marketplace_platform.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734550
+    m_Key: lib.biz.ai_infrastructure.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734551
+    m_Key: lib.biz.ai_infrastructure.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734552
+    m_Key: lib.biz.ai_infrastructure.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734553
+    m_Key: lib.biz.ai_infrastructure.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734554
+    m_Key: lib.biz.longevity_biotech.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734555
+    m_Key: lib.biz.longevity_biotech.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734556
+    m_Key: lib.biz.longevity_biotech.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734557
+    m_Key: lib.biz.longevity_biotech.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734558
+    m_Key: lib.biz.defense_drones.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734559
+    m_Key: lib.biz.defense_drones.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734560
+    m_Key: lib.biz.defense_drones.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734561
+    m_Key: lib.biz.defense_drones.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734562
+    m_Key: lib.biz.venture_fund.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734563
+    m_Key: lib.biz.venture_fund.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734564
+    m_Key: lib.biz.venture_fund.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734565
+    m_Key: lib.biz.venture_fund.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734566
+    m_Key: lib.biz.family_office.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734567
+    m_Key: lib.biz.family_office.pitch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734568
+    m_Key: lib.biz.family_office.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734569
+    m_Key: lib.biz.family_office.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734570
+    m_Key: lib.path.tech_founder.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734571
+    m_Key: lib.path.tech_founder.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734572
+    m_Key: lib.path.tech_founder.example
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734573
+    m_Key: lib.path.roll_up.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734574
+    m_Key: lib.path.roll_up.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734575
+    m_Key: lib.path.roll_up.example
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734576
+    m_Key: lib.path.franchise_king.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734577
+    m_Key: lib.path.franchise_king.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734578
+    m_Key: lib.path.franchise_king.example
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734579
+    m_Key: lib.path.real_estate.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734580
+    m_Key: lib.path.real_estate.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734581
+    m_Key: lib.path.real_estate.example
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734582
+    m_Key: lib.path.brand_builder.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734583
+    m_Key: lib.path.brand_builder.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734584
+    m_Key: lib.path.brand_builder.example
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734585
+    m_Key: lib.path.energy.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734586
+    m_Key: lib.path.energy.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734587
+    m_Key: lib.path.energy.example
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734588
+    m_Key: lib.path.care_economy.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734589
+    m_Key: lib.path.care_economy.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734590
+    m_Key: lib.path.care_economy.example
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734591
+    m_Key: lib.path.marketplace.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734592
+    m_Key: lib.path.marketplace.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734593
+    m_Key: lib.path.marketplace.example
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734594
+    m_Key: enc.jtbd.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734595
+    m_Key: enc.jtbd.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734596
+    m_Key: enc.disruption.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734597
+    m_Key: enc.disruption.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734598
+    m_Key: enc.five_forces.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734599
+    m_Key: enc.five_forces.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734600
+    m_Key: enc.disciplined_e.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734601
+    m_Key: enc.disciplined_e.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734602
+    m_Key: enc.beachhead.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734603
+    m_Key: enc.beachhead.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734604
+    m_Key: enc.ltv_cac.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734605
+    m_Key: enc.ltv_cac.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734606
+    m_Key: enc.customer_dev.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734607
+    m_Key: enc.customer_dev.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734608
+    m_Key: enc.lean_startup.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734609
+    m_Key: enc.lean_startup.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734610
+    m_Key: enc.blue_ocean.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734611
+    m_Key: enc.blue_ocean.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734612
+    m_Key: enc.good_strategy.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734613
+    m_Key: enc.good_strategy.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734614
+    m_Key: enc.effectuation.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734615
+    m_Key: enc.effectuation.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734616
+    m_Key: enc.search_fund.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734617
+    m_Key: enc.search_fund.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734618
+    m_Key: enc.business_model_canvas.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734619
+    m_Key: enc.business_model_canvas.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734620
+    m_Key: enc.flywheel.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734621
+    m_Key: enc.flywheel.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734622
+    m_Key: enc.customer_centricity.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734623
+    m_Key: enc.customer_centricity.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734624
+    m_Key: enc.revenue_profit.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734625
+    m_Key: enc.revenue_profit.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734626
+    m_Key: enc.margin.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734627
+    m_Key: enc.margin.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734628
+    m_Key: enc.unit_economics.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734629
+    m_Key: enc.unit_economics.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734630
+    m_Key: enc.break_even.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734631
+    m_Key: enc.break_even.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734632
+    m_Key: enc.cash_gap.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734633
+    m_Key: enc.cash_gap.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734634
+    m_Key: enc.recurring_revenue.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734635
+    m_Key: enc.recurring_revenue.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734636
+    m_Key: enc.valuation_multiple.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734637
+    m_Key: enc.valuation_multiple.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734638
+    m_Key: enc.dilution.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734639
+    m_Key: enc.dilution.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734640
+    m_Key: enc.franchise_royalty.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734641
+    m_Key: enc.franchise_royalty.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734642
+    m_Key: enc.roll_up.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734643
+    m_Key: enc.roll_up.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734644
+    m_Key: enc.ipo.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734645
+    m_Key: enc.ipo.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734646
+    m_Key: enc.cap_rate.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734647
+    m_Key: enc.cap_rate.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734648
+    m_Key: enc.compounding.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734649
+    m_Key: enc.compounding.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734650
+    m_Key: enc.ponzi.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734651
+    m_Key: enc.ponzi.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734652
+    m_Key: enc.ponzi.flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734653
+    m_Key: enc.ponzi.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734654
+    m_Key: enc.mlm.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734655
+    m_Key: enc.mlm.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734656
+    m_Key: enc.mlm.flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734657
+    m_Key: enc.mlm.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734658
+    m_Key: enc.fake_reviews.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734659
+    m_Key: enc.fake_reviews.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734660
+    m_Key: enc.fake_reviews.flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734661
+    m_Key: enc.fake_reviews.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734662
+    m_Key: enc.cash_payroll.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734663
+    m_Key: enc.cash_payroll.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734664
+    m_Key: enc.cash_payroll.flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734665
+    m_Key: enc.cash_payroll.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734666
+    m_Key: enc.misclassification.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734667
+    m_Key: enc.misclassification.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734668
+    m_Key: enc.misclassification.flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734669
+    m_Key: enc.misclassification.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734670
+    m_Key: enc.counterfeit.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734671
+    m_Key: enc.counterfeit.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734672
+    m_Key: enc.counterfeit.flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734673
+    m_Key: enc.counterfeit.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734674
+    m_Key: enc.guru_course.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734675
+    m_Key: enc.guru_course.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734676
+    m_Key: enc.guru_course.flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734677
+    m_Key: enc.guru_course.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734678
+    m_Key: enc.rug_pull.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734679
+    m_Key: enc.rug_pull.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734680
+    m_Key: enc.rug_pull.flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734681
+    m_Key: enc.rug_pull.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734682
+    m_Key: enc.ceo_fraud.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734683
+    m_Key: enc.ceo_fraud.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734684
+    m_Key: enc.ceo_fraud.flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734685
+    m_Key: enc.ceo_fraud.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734686
+    m_Key: enc.franchise_scam.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734687
+    m_Key: enc.franchise_scam.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734688
+    m_Key: enc.franchise_scam.flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734689
+    m_Key: enc.franchise_scam.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734690
+    m_Key: enc.loan_shark.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734691
+    m_Key: enc.loan_shark.body
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734692
+    m_Key: enc.loan_shark.flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734693
+    m_Key: enc.loan_shark.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734694
+    m_Key: lib.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734695
+    m_Key: lib.subtitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734696
+    m_Key: lib.disclaimer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734697
+    m_Key: lib.tier.label
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734698
+    m_Key: lib.tier.locked
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734699
+    m_Key: lib.tier.gap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734700
+    m_Key: lib.field.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734701
+    m_Key: lib.field.margin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734702
+    m_Key: lib.field.payback
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734703
+    m_Key: lib.field.months
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734704
+    m_Key: lib.field.risk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734705
+    m_Key: lib.field.trend_now
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734706
+    m_Key: lib.field.trend_2030
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734707
+    m_Key: lib.field.skills
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734708
+    m_Key: lib.field.first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734709
+    m_Key: lib.field.grows
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734710
+    m_Key: lib.promising.now
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734711
+    m_Key: lib.promising.future
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734712
+    m_Key: lib.paths.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734713
+    m_Key: lib.paths.progress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734714
+    m_Key: lib.paths.honesty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734715
+    m_Key: enc.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734716
+    m_Key: enc.kind.framework
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734717
+    m_Key: enc.kind.term
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734718
+    m_Key: enc.kind.scheme
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734719
+    m_Key: enc.scheme.gray
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734720
+    m_Key: enc.scheme.black
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734721
+    m_Key: enc.scheme.scam
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734722
+    m_Key: enc.flags
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734723
+    m_Key: enc.cost
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734724
+    m_Key: enc.source
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734725
+    m_Key: advisor.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734726
+    m_Key: advisor.intro
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734727
+    m_Key: advisor.horizon.now
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734728
+    m_Key: advisor.horizon.future
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734729
+    m_Key: advisor.verdict.go
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734730
+    m_Key: advisor.verdict.stretch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734731
+    m_Key: advisor.verdict.not_yet
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734732
+    m_Key: advisor.reason.affordable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734733
+    m_Key: advisor.reason.lean_start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734734
+    m_Key: advisor.reason.save_up
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734735
+    m_Key: advisor.reason.skills_fit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734736
+    m_Key: advisor.reason.skill_gap
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734737
+    m_Key: advisor.reason.hot_now
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734738
+    m_Key: advisor.reason.future_wave
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734739
+    m_Key: advisor.reason.fading
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734740
+    m_Key: advisor.reason.too_risky
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734741
+    m_Key: advisor.reason.fast_payback
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1800877445734742
+    m_Key: advisor.reason.playable
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

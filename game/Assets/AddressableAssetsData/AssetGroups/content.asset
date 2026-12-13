@@ -21,6 +21,12 @@ MonoBehaviour:
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
     m_FolderGuid: 
+  - m_GUID: dd62d11a5d244744917db0a64b202285
+    m_Address: content/library
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+    m_FolderGuid: 
   - m_GUID: d2af23ca843b94c23a604455a4e0fb54
     m_Address: content/balance
     m_ReadOnly: 0
